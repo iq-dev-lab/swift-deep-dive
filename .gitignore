@@ -1,0 +1,97 @@
+# Xcode
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+.packages/
+
+# CocoaPods
+Pods/
+*.xcworkspace
+# Podfile.lock 은 보통 커밋함 — 필요 시 주석 해제
+# Podfile.lock
+
+# Carthage
+Carthage/Build/
+Carthage/Checkouts/
+
+# Accio
+Dependencies/
+.accio/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Code Injection / Playgrounds
+iOSInjectionProject/
+*.playground/playground.xcworkspace
+timeline.xctimeline
+playground.xcworkspace
+
+# Provisioning
+*.mobileprovision
+*.cer
+*.p12
+
+# Swift compiler / 산출물
+*.o
+*.a
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+*.abi.json
+
+# SIL / 어셈블리 덤프 (이 레포의 실험 산출물)
+*.sil
+*.s
+*.ll
+*.bc
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.cursor/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temp
+*.tmp
+*.swp
+*.bak
+*~
+.env
+.env.local
+.env.*.local
